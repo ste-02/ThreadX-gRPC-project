@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+service SensorReader {
+    rpc Subscribe (Empty) returns (stream SensorData);
+}
+
+message Empty {}
+
+message SensorData {
+    float x = 1;
+    float y = 2;
+    float z = 3;
+}

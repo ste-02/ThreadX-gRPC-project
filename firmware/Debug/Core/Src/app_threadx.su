@@ -1,0 +1,8 @@
+../Core/Src/app_threadx.c:95:6:App_ThreadX_Init	56	static
+../Core/Src/app_threadx.c:154:6:MX_ThreadX_Init	8	static
+../Core/Src/app_threadx.c:168:19:sensor_read	24	static
+../Core/Src/app_threadx.c:180:6:HAL_I2C_MemRxCpltCallback	16	static
+../Core/Src/app_threadx.c:186:19:data_send	16	static
+../Core/Src/app_threadx.c:194:6:HAL_UART_TxCpltCallback	16	static
+../Core/Src/app_threadx.c:200:6:producer_start	16	static
+../Core/Src/app_threadx.c:220:6:consumer_start	16	static
